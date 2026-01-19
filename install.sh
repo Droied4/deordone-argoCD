@@ -1,1 +1,0 @@
-con paciencia y saliva
